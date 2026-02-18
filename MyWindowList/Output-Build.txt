@@ -1,0 +1,6 @@
+﻿Build started at 13:16...
+1>------ Build started: Project: MyWindowList, Configuration: Debug Any CPU ------
+1>Skipping analyzers to speed up the build. You can execute 'Build' or 'Rebuild' command to run analyzers.
+1>MyWindowList -> C:\Users\student\Downloads\Програмування\MyWindowList\MyWindowList\bin\Debug\net9.0-windows\MyWindowList.dll
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 13:16 and took 00,541 seconds ==========
